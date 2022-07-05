@@ -23,3 +23,5 @@ The embedder lives in `src/`.
 When you install the development dependencies, is also downloads a precompiled version of the Flutter engine from this repo from Sony: https://github.com/sony/flutter-embedded-linux/releases/. This repo contains much more than the engine precompiled binary `libflutter_engine.so`, but this is all we need, so only this `.so` file is extracted from the downloaded archive. Google also seem to provide some precompiled binaries but only in release mode unfortunately.
 
 This shared library is linked to the embedder and it's used with this header file: https://github.com/flutter/engine/blob/main/shell/platform/embedder/embedder.h. A copy of this header file can be found in `src/third_party`.
+
+The header contains lots of documentation about every function exposed by the Flutter Engine, but lacks examples. I found myself sometimes browsing through the code of https://github.com/go-flutter-desktop/go-flutter in order to figure out how to set up the engine.
